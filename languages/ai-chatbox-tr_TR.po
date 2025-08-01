@@ -1,0 +1,120 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AI Chatbox\n"
+"POT-Creation-Date: 2025-01-15 16:30+0000\n"
+"PO-Revision-Date: 2025-01-15 16:30+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "AI Chatbox Settings"
+msgstr "AI Chatbox Ayarları"
+
+msgid "General Settings"
+msgstr "Genel Ayarlar"
+
+msgid "Chatbox Position"
+msgstr "Chatbox Konumu"
+
+msgid "Bottom Right"
+msgstr "Sağ Alt"
+
+msgid "Bottom Left"
+msgstr "Sol Alt"
+
+msgid "Top Right"
+msgstr "Sağ Üst"
+
+msgid "Top Left"
+msgstr "Sol Üst"
+
+msgid "Chatbox Color"
+msgstr "Chatbox Rengi"
+
+msgid "Primary Color"
+msgstr "Ana Renk"
+
+msgid "Secondary Color"
+msgstr "İkincil Renk"
+
+msgid "Chatbox Size"
+msgstr "Chatbox Boyutu"
+
+msgid "Small"
+msgstr "Küçük"
+
+msgid "Medium"
+msgstr "Orta"
+
+msgid "Large"
+msgstr "Büyük"
+
+msgid "AI Provider"
+msgstr "AI Sağlayıcısı"
+
+msgid "OpenAI"
+msgstr "OpenAI"
+
+msgid "Anthropic"
+msgstr "Anthropic"
+
+msgid "Google"
+msgstr "Google"
+
+msgid "Hugging Face"
+msgstr "Hugging Face"
+
+msgid "API Key"
+msgstr "API Anahtarı"
+
+msgid "Save Settings"
+msgstr "Ayarları Kaydet"
+
+msgid "Settings saved successfully!"
+msgstr "Ayarlar başarıyla kaydedildi!"
+
+msgid "Error saving settings."
+msgstr "Ayarlar kaydedilirken hata oluştu."
+
+msgid "Welcome Message"
+msgstr "Hoş Geldin Mesajı"
+
+msgid "Placeholder Text"
+msgstr "Yer Tutucu Metin"
+
+msgid "Button Text"
+msgstr "Buton Metni"
+
+msgid "Chat with AI"
+msgstr "AI ile Sohbet Et"
+
+msgid "Send"
+msgstr "Gönder"
+
+msgid "Loading..."
+msgstr "Yükleniyor..."
+
+msgid "Error occurred. Please try again."
+msgstr "Hata oluştu. Lütfen tekrar deneyin."
+
+msgid "Language"
+msgstr "Dil"
+
+msgid "Turkish"
+msgstr "Türkçe"
+
+msgid "English"
+msgstr "İngilizce"
+
+msgid "German"
+msgstr "Almanca"
+
+msgid "French"
+msgstr "Fransızca"
+
+msgid "Spanish"
+msgstr "İspanyolca" 

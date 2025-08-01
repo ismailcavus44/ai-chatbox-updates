@@ -1,0 +1,120 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: AI Chatbox\n"
+"POT-Creation-Date: 2025-01-15 16:30+0000\n"
+"PO-Revision-Date: 2025-01-15 16:30+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "AI Chatbox Settings"
+msgstr "Paramètres de la boîte de chat IA"
+
+msgid "General Settings"
+msgstr "Paramètres généraux"
+
+msgid "Chatbox Position"
+msgstr "Position de la boîte de chat"
+
+msgid "Bottom Right"
+msgstr "Bas droite"
+
+msgid "Bottom Left"
+msgstr "Bas gauche"
+
+msgid "Top Right"
+msgstr "Haut droite"
+
+msgid "Top Left"
+msgstr "Haut gauche"
+
+msgid "Chatbox Color"
+msgstr "Couleur de la boîte de chat"
+
+msgid "Primary Color"
+msgstr "Couleur primaire"
+
+msgid "Secondary Color"
+msgstr "Couleur secondaire"
+
+msgid "Chatbox Size"
+msgstr "Taille de la boîte de chat"
+
+msgid "Small"
+msgstr "Petit"
+
+msgid "Medium"
+msgstr "Moyen"
+
+msgid "Large"
+msgstr "Grand"
+
+msgid "AI Provider"
+msgstr "Fournisseur d'IA"
+
+msgid "OpenAI"
+msgstr "OpenAI"
+
+msgid "Anthropic"
+msgstr "Anthropic"
+
+msgid "Google"
+msgstr "Google"
+
+msgid "Hugging Face"
+msgstr "Hugging Face"
+
+msgid "API Key"
+msgstr "Clé API"
+
+msgid "Save Settings"
+msgstr "Enregistrer les paramètres"
+
+msgid "Settings saved successfully!"
+msgstr "Paramètres enregistrés avec succès !"
+
+msgid "Error saving settings."
+msgstr "Erreur lors de l'enregistrement des paramètres."
+
+msgid "Welcome Message"
+msgstr "Message de bienvenue"
+
+msgid "Placeholder Text"
+msgstr "Texte d'espace réservé"
+
+msgid "Button Text"
+msgstr "Texte du bouton"
+
+msgid "Chat with AI"
+msgstr "Discuter avec l'IA"
+
+msgid "Send"
+msgstr "Envoyer"
+
+msgid "Loading..."
+msgstr "Chargement..."
+
+msgid "Error occurred. Please try again."
+msgstr "Une erreur s'est produite. Veuillez réessayer."
+
+msgid "Language"
+msgstr "Langue"
+
+msgid "Turkish"
+msgstr "Turc"
+
+msgid "English"
+msgstr "Anglais"
+
+msgid "German"
+msgstr "Allemand"
+
+msgid "French"
+msgstr "Français"
+
+msgid "Spanish"
+msgstr "Espagnol" 
