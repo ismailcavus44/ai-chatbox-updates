@@ -18,7 +18,7 @@ if (!defined('ABSPATH')) {
 // Eklenti sınıfı
 class AI_Chatbox {
     
-    private $github_repo = 'kriptobekir/ai-chatbox-updates';
+    private $github_repo = 'ismailcavus/ai-chatbox-updates';
     private $plugin_slug = 'ai-chatbox';
     private $current_version = '1.0.0';
     
